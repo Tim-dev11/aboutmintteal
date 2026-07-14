@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media (max-width: 768px) {
+            .mainbox{
+                height: 1650px !important;
+            }
+            .inbox1{
+                width: 95% !important;
+                height: 500px !important;
+                background-size: cover !important;
+                background-position: center !important;
+            }
+            .inbox2{
+                width: 95% !important;
+                height: 1100px !important;
+            }
+            .inbox2 button{
+                width: 120px !important;
+                height: 38px !important;
+            }
+            .inbox2 h2{
+                font-size: 44px !important;
+            }
+        }
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .mainbox{
+                height: 1450px !important;
+            }
+            .inbox2{
+                height: 1400px !important;
+            }
+            .inbox2 button{
+                width: 120px !important;
+                height: 38px !important;
+            }
+        }
+        button{
+            background: rgb(101, 69, 10);
+            color: white;
+            border: 2px solid white;
+            cursor: pointer;
+            margin-top: 40px;
+            height: 40px;
+            width: 20%;
+            font-size: 18px;
+        }
+        .mainbox{
+            width: 100%;
+            height: 950px;
+            background-color: rgb(10, 17, 40);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding-top: 30px;
+            gap: 40px;
+        }
+        .inbox1{
+            width: 43%;
+            height: 630px;
+            background-color: white;
+            background-image: url(images/bedding7.jpg);
+            background-size: cover;
+            background-position: center;
+            border-radius: 15px;
+        }
+        .inbox2{
+            width: 45%;
+            height: 940px;
+            background-color: transparent;
+            font-size: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: rgb(194, 192, 192);
+        }
+        .inbox2 p, h1, h2, h3{
+            margin: 0px;
+            padding: 0px;
+        }
+    </style>
+</head>
+<body>
+
+
+    <div id="navbar"></div>
+    <div class="mainbox">
+        <div class="inbox1"></div>
+        <div class="inbox2">
+            <p style="font-size: 20px;"><i>6 × 6</i></p><br>
+            <h2 style="font-size: 57px; color: burlywood;"><b>Mint Teal Bedsheets</b></h2>
+            <p style="font-size: 22px;">With 4 pillowcases</p><br>
+            <h2 style="font-size: 35px; color: burlywood;"><b>₦ 9,000</b></h2><br><br>
+            <p style="line-height: 20px;">Transform your sleeping space into a peaceful sanctuary with this beautifully designed botanical bedding set, where elegance meets comfort in the most refreshing way. Inspired by the delicate beauty of nature, this stunning collection is crafted to create an atmosphere of calm, relaxation, and timeless sophistication.</p><br>
+            <p style="line-height: 20px;">The first thing you’ll notice is the breathtaking aqua-blue backdrop—a soft, refreshing shade that instantly brightens your room while creating a soothing and welcoming environment. Reminiscent of clear skies and tranquil waters, this vibrant yet calming color serves as the perfect canvas for the intricate black branch patterns gracefully spread across the fabric.</p><br>
+            <p style="line-height: 20px;">The delicate tree-branch design evokes the beauty of a quiet forest morning, where nature unfolds in subtle elegance. Each branch appears thoughtfully placed, creating a harmonious flow that transforms your bed into a work of art. The contrast between the soft blue background and the detailed dark botanical print adds depth, character, and visual appeal without overwhelming the room.</p><br>
+            <p style="line-height: 20px;">More than just bedding, this set is an invitation to unwind. Imagine stepping into your bedroom after a long day and being welcomed by a design that instantly calms your mind. The gentle colors and nature-inspired patterns work together to create a peaceful retreat where stress fades away and relaxation takes center stage.</p><br>
+            <p style="line-height: 20px;">Whether you’re redesigning your master bedroom, upgrading a guest room, furnishing a student apartment, or simply refreshing your home décor, this bedding set offers remarkable versatility. Its modern botanical aesthetic blends effortlessly with contemporary, minimalist, Scandinavian, coastal, and even luxury-inspired interiors.</p><br>
+            <p style="line-height: 20px;">The matching pillowcases complete the look perfectly, creating a seamless and professionally styled appearance. Every detail has been designed to enhance the overall aesthetic, allowing your bedroom to feel organized, inviting, and effortlessly elegant.</p><br>
+            <a href=https://wa.me/2348035790668?text=Hi%20I%20want%20to%20order%20the%206x6%20Mint%20Teal%20Bedsheet>
+                <button style="width: 20%; border-radius: 30px;" ><b>Order Now</b></button>
+            </a>
+        </div>
+    </div>
+
+
+
+
+
+    <script>
+        fetch("test2.html")
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById("navbar").innerHTML = data;
+
+    // Navbar functionality
+    const navbar2 = document.getElementById("navbar2");
+    const menuToggle = document.getElementById("menu-toggle");
+
+    if (menuToggle && navbar2) {
+      menuToggle.addEventListener("click", () => {
+        navbar2.classList.toggle("open");
+      });
+    }
+
+    document.querySelectorAll(".dropdown > a").forEach(link => {
+      link.addEventListener("click", e => {
+        if (window.innerWidth <= 768) {
+          e.preventDefault();
+          e.stopPropagation();
+          link.parentElement.classList.toggle("open");
+        }
+      });
+    });
+  });
+    </script>
+</body>
+</html>
